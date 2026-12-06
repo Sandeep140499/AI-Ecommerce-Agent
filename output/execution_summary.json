@@ -1,0 +1,43 @@
+{
+  "completedAt": "2026-12-06T07:59:19.649Z",
+  "status": "completed_with_errors",
+  "testMode": false,
+  "totalVendorProducts": 25,
+  "totalSalesRecords": 10692,
+  "sales": {
+    "totalRevenue": 2667260.23,
+    "totalUnits": 12281,
+    "totalOrders": 9950,
+    "totalOrderLines": 10692,
+    "includedOrderLines": 10218,
+    "excludedOrderLines": 474,
+    "distinctObservedSkus": 3343,
+    "activeSkus": 3191,
+    "nonMovingSkuCount": 152,
+    "averageOrderValue": 268.07
+  },
+  "content": {
+    "total": 25,
+    "successful": 25,
+    "failed": 0
+  },
+  "competitors": {
+    "selected": 5,
+    "matched": 5,
+    "failed": 0
+  },
+  "images": {
+    "selected": 3,
+    "successful": 0,
+    "failed": 3
+  },
+  "excelReport": {
+    "generated": true,
+    "path": "output\\AI_Ecommerce_Report.xlsx"
+  },
+  "errors": [
+    "Image BM349936: Gemini image generation quota is unavailable. Check API quota or billing before retrying.",
+    "Image BM349937: Skipped: Gemini image generation quota is unavailable.",
+    "Image BM349938: Skipped: Gemini image generation quota is unavailable."
+  ]
+}

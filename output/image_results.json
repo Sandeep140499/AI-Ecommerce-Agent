@@ -1,0 +1,29 @@
+{
+  "totalAvailableProducts": 25,
+  "selectedProducts": 3,
+  "successful": 0,
+  "failed": 3,
+  "images": [],
+  "errors": [
+    {
+      "sku": "BM349936",
+      "error": "Gemini image generation quota is unavailable. Check API quota or billing before retrying."
+    },
+    {
+      "sku": "BM349937",
+      "error": "Skipped: Gemini image generation quota is unavailable."
+    },
+    {
+      "sku": "BM349938",
+      "error": "Skipped: Gemini image generation quota is unavailable."
+    }
+  ],
+  "assumptions": [
+    "Image generation is limited to control API costs.",
+    "The original vendor image is used as a visual reference.",
+    "Generated images require visual quality verification.",
+    "IMAGE_LIMIT can be increased to process all products.",
+    "Previously generated image files are reused.",
+    "Remaining requests are skipped when image quota is unavailable."
+  ]
+}
